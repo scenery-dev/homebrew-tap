@@ -1,24 +1,24 @@
 class Scenery < Formula
   desc "Governed AI platform for skills, MCP servers, and plugins"
   homepage "https://scenery.dev"
-  version "2.7.0"
+  version "2.7.3"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://github.com/scenery-dev/scenery/releases/download/v#{version}/scenery-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "ca10efc86c2918900f76ddda1ef26fcbcd4cc62b730791c44ff94b8ae0136f40"
+      sha256 "46602cff7accf482da582398eb95fab4435f7e57ad54db74edc1b5bfa3dd5c77"
     end
     on_intel do
       url "https://github.com/scenery-dev/scenery/releases/download/v#{version}/scenery-#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "f9b40b4ab5935835fdc96189c5d551cd46f69f43539c32c1b12ad605e7530d95"
+      sha256 "4223a46aed0ded5e87364b22c7213a5a5588aa51a439269e1a6940ff902937b8"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/scenery-dev/scenery/releases/download/v#{version}/scenery-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ceff017f6fd0e93b9641ed821119021df5a84e905bb106df2cc5391bef8c25da"
+      sha256 "47f0d8b1cc9e916cde3687b446ee2b894c09e4a7838ca46e0e670d87cbc95ceb"
     end
     # ARM Linux not yet built. Track demand before adding.
   end
